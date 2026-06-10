@@ -8,6 +8,10 @@ Trained on the [Real-Time Traffic Accidents](https://www.kaggle.com/datasets/isl
 ![Accuracy](https://img.shields.io/badge/Val%20Accuracy-94%25-brightgreen)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
+## 🎬 Demo
+<img width="800" height="450" alt="accident_detection_demo" src="https://github.com/user-attachments/assets/3dd00c08-519a-40b1-a6d8-53b5eaaa1a63" />
+
+
 ---
 
 ## 📌 How It Works
